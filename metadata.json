@@ -1,0 +1,6 @@
+{
+  "name": "ULC İş Güvenliği – Kurumsal Web, ULCStore ve İş Yönetim Sistemi",
+  "description": "ULC İş Güvenliği kurumsal web sitesi, İSG mevzuat rehberi, ULCStore e-ticaret mağazası, iş takip ve ön muhasebe yönetim sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

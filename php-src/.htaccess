@@ -1,0 +1,25 @@
+RewriteEngine On
+
+# Pass Authorization header to PHP on shared hosting (Apache/CGI/FastCGI)
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Block direct HTTP access to sensitive directories
+RewriteRule ^(config|core|modules|sql)/ - [F,L]
+
+# Sitemap shortcut
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# Route API requests to PHP API router (works at root and in subdirectories)
+RewriteRule ^api(?:/(.*))?$ api/index.php [QSA,L]
+
+# Serve existing files from root or dist/
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteCond %{DOCUMENT_ROOT}/dist%{REQUEST_URI} -f
+RewriteRule ^(.*)$ dist/$1 [L]
+
+# Fallback SPA routes to index.php
+RewriteRule ^ index.php [L]

@@ -1,0 +1,1113 @@
+# ULC İŞ GÜVENLİĞİ – KURUMSAL WEB SİTESİ, ULCSTORE E-TİCARET VE İŞ YÖNETİM SİSTEMİ
+
+Mevcut AI Studio proje sohbetini, önceki konuşmaları, yüklenen dosyaları, mevcut kodları ve proje kararlarını dikkatlice incele. Bu projeyi sıfırdan rastgele yeniden tasarlama. Önceden belirlenmiş bir yapı veya çalışan kod varsa incele, koru ve üzerine geliştir.
+
+Yeni geliştirilecek sistem **ULC İŞ GÜVENLİĞİ** isimli bireysel işletme için kurumsal web sitesi, e-ticaret, iş takip ve satış/ön muhasebe sistemi olacaktır.
+
+Yüklenen ULC logosunu incele ve logo, renkler, marka kimliği ve tasarım yaklaşımında referans olarak kullan.
+
+---
+
+## 1. İŞLETME BİLGİLERİ
+
+**Firma adı:** ULC İŞ GÜVENLİĞİ
+
+**Telefon:** 0552 708 49 80
+
+**E-posta:** info@ulcmedya.com
+
+**Adres:** Mimar Sinan Mh, Karapınar Cd, No:48 – Merkez/Adıyaman
+
+Firma faaliyetleri:
+
+- İş güvenliği ekipmanları.
+- İş güvenliği yönlendirme tabelaları.
+- İş güvenliği levhaları.
+- İş güvenliği formları.
+- İş güvenliği dokümanları.
+- Acil durum ve tahliye yönlendirmeleri.
+- Kaçış planları ve acil durum planlarının görsel tasarımı.
+- İşletmelere özel iş güvenliği görsel ve doküman tasarımı.
+- Tasarım ürünlerinin baskısı.
+- Baskı ve tasarım ürünlerinin yerinde uygulanması.
+- İş güvenliği alanında tasarım, uygulama ve danışmanlık hizmetleri.
+- Kurum ve işletmelere özel iş güvenliği ürün ve hizmetleri.
+
+Sistem hem kurumsal bilgilendirme ve tanıtım amacı taşıyacak hem de ULCStore üzerinden ürün satışı yapacaktır.
+
+---
+
+# 2. TEKNOLOJİ VE PROJE MİMARİSİ
+
+Projeyi PHP ve MySQL tabanlı, paylaşımlı hosting ortamlarında çalışabilecek şekilde oluştur.
+
+Sunucuda SSH, Composer veya Node.js çalıştırma zorunluluğu olmayacak.
+
+Frontend geliştirme sırasında npm kullanılabilir. Ancak geliştirme, test ve build işlemleri tamamlandıktan sonra sunucuya yüklenebilecek çalışır dosyalar ayrı bir `release` klasörüne aktarılmalıdır.
+
+## Proje mimarisi
+
+- Modüler yapı kullan.
+- PHP dosyalarını tek bir büyük dosyada birleştirme.
+- JavaScript dosyalarını devasa tek dosyaya dönüştürme.
+- CSS dosyalarını gereksiz şekilde büyütme.
+- Her modül kendi dosya ve klasör yapısına sahip olsun.
+- Ortak işlemler CORE sistemi üzerinden yürütülsün.
+- Veritabanı bağlantısı tek bir merkezi yapıda olsun.
+- PDO ve prepared statement kullan.
+- CSRF, XSS, SQL Injection, oturum güvenliği ve yetki kontrolü önlemlerini uygula.
+- Yönetim paneli ile müşteri tarafını birbirinden ayır.
+- Responsive tasarım kullan.
+- Türkçe dil desteği ve Türkçe karakterler eksiksiz olsun.
+- Tarihler Türkiye formatında gösterilsin.
+- Para birimi varsayılan TL olsun.
+- Sistem masaüstü, tablet ve mobil cihazlarda düzgün çalışsın.
+- Kullanılmayan, gereksiz veya tekrar eden kodlar oluşturma.
+- Veritabanı tabloları, ilişkiler ve indeksler doğru oluşturulsun.
+- Modüller birbirine bağımlı ve kırılgan bir yapı oluşturmasın.
+
+Proje klasör yapısını geliştirme aşamasında düzenli tut. Sunucuya aktarılacak dosyaları `release` klasöründe hazırla.
+
+---
+
+# 3. KURUMSAL WEB SİTESİ
+
+Ana web sitesi profesyonel, güven veren, modern ve iş güvenliği sektörüne uygun bir tasarıma sahip olsun.
+
+Yüklenen ULC logosuna uygun renkler kullan. İş güvenliği sarısı, siyah, beyaz ve logo ile uyumlu renkler tasarımda değerlendirilebilir.
+
+Ana sayfa yalnızca ürün listeleyen bir mağaza olmasın. Öncelikli olarak firmanın hizmetlerini tanıtan kurumsal bir web sitesi olsun.
+
+## Ana sayfa
+
+Ana sayfada aşağıdaki bölümler bulunmalı:
+
+- Profesyonel hero alanı.
+- Firma tanıtımı.
+- İş güvenliği alanındaki hizmetler.
+- İş güvenliği tabelaları.
+- İş güvenliği ekipmanları.
+- Acil durum ve kaçış planları.
+- İş güvenliği form ve dokümanları.
+- Tasarım ve baskı hizmetleri.
+- Uygulama hizmetleri.
+- İşletmelere özel çözümler.
+- Ürün kategorilerine yönlendirme.
+- ULCStore mağazasına yönlendirme.
+- Neden ULC İş Güvenliği?
+- Öne çıkan ürünler.
+- Hizmet verilen alanlar.
+- İletişim alanı.
+- WhatsApp üzerinden iletişim.
+- Telefon ile arama.
+- Teklif talep formu.
+- Footer.
+
+Ana sayfa tasarımı profesyonel bir iş güvenliği firması izlenimi vermeli.
+
+Gereksiz animasyonlar, ağır sliderlar ve kullanıcı deneyimini bozacak efektlerden kaçın.
+
+---
+
+# 4. KURUMSAL MENÜ VE SAYFA İÇERİKLERİ
+
+Yönetim panelinden düzenlenebilir kurumsal sayfalar oluştur.
+
+Menüler:
+
+- Ana Sayfa
+- Hakkımızda
+- Hizmetlerimiz
+- İş Güvenliği
+- İş Güvenliği Levhaları
+- Acil Durum ve Kaçış Planları
+- İş Güvenliği Formları
+- Tasarım ve Baskı
+- Uygulama Hizmetleri
+- İş Güvenliği Danışmanlığı
+- İş Güvenliği Mevzuatı
+- İş Güvenliği Sınıfları
+- ULCStore
+- İletişim
+
+Bu menü yapısı yönetim panelinden düzenlenebilir olsun.
+
+Sayfa ekleme, silme, düzenleme, sıralama, menüde göster/gizle, SEO başlık, SEO açıklaması ve URL slug işlemleri yapılabilsin.
+
+---
+
+# 5. İŞ GÜVENLİĞİ BİLGİLENDİRME VE MEVZUAT BÖLÜMÜ
+
+İş güvenliği konusunda ziyaretçilere bilgilendirici içerikler sunan bir bölüm oluştur.
+
+İçerik konuları:
+
+- 6331 sayılı İş Sağlığı ve Güvenliği Kanunu.
+- İş sağlığı ve güvenliği ile ilgili yürürlükteki mevzuat.
+- İş güvenliği işaretleri ve levhaları.
+- Acil durum işaretleri.
+- Yangın işaretleri.
+- Yasaklayıcı işaretler.
+- Uyarı işaretleri.
+- Zorunluluk işaretleri.
+- İş güvenliği uzmanı sınıfları.
+- A, B ve C sınıfı iş güvenliği uzmanlığı.
+- Tehlike sınıfları.
+- Az tehlikeli, tehlikeli ve çok tehlikeli işyerleri.
+- İşveren yükümlülükleri.
+- Acil durum planları.
+- Tahliye ve kaçış planları.
+- İş güvenliği dokümanları.
+- İş güvenliği uygulamalarında kullanılan temel dokümanlar.
+
+Mevzuat içerikleri oluştururken güncel ve doğrulanabilir kaynaklara dayan.
+
+Öncelikli kaynaklar:
+
+- Resmî Gazete.
+- Çalışma ve Sosyal Güvenlik Bakanlığı.
+- İş Sağlığı ve Güvenliği Genel Müdürlüğü.
+- İlgili resmi mevzuat kaynakları.
+
+Yürürlükten kaldırılmış mevzuatı güncel mevzuat gibi gösterme.
+
+Mevzuat içeriklerinde:
+
+- Mevzuat adı.
+- Kanun veya yönetmelik numarası.
+- İlgili tarih.
+- İlgili maddeler.
+- Resmî kaynak bağlantısı.
+- Son güncelleme tarihi.
+
+bilgileri mümkün olduğunda yer alsın.
+
+Mevzuat içerikleri hukuki danışmanlık veya kesin hukuki yorum olarak sunulmasın. Mevzuat değişiklikleri kontrol edilmeden kesin güncellik iddiası yapılmasın.
+
+İş güvenliği uzmanı sınıfları, işyerlerinin tehlike sınıfları ve ilgili mevzuat konusunda ziyaretçilere anlaşılır bilgilendirme sun.
+
+Bu bölüm SEO uyumlu içerik yönetim sistemine bağlı olsun.
+
+---
+
+# 6. ULCSTORE – E-TİCARET MODÜLÜ
+
+Ana menüde ayrı bir ULCStore menüsü bulunmalı.
+
+ULCStore bağımsız bir alışveriş deneyimi sunmalı ancak aynı sistemin veritabanı, müşteri, ürün, sipariş ve muhasebe altyapısını kullanmalı.
+
+## Ürün kategorileri
+
+Kategori yapısı yönetilebilir olsun.
+
+Örnek kategoriler:
+
+- İş Güvenliği Levhaları.
+- Yasaklayıcı İşaretler.
+- Uyarı İşaretleri.
+- Zorunluluk İşaretleri.
+- Yangın İşaretleri.
+- Acil Durum İşaretleri.
+- Tahliye İşaretleri.
+- İş Güvenliği Ekipmanları.
+- İş Güvenliği Formları.
+- İş Güvenliği Dokümanları.
+- Acil Durum Planları.
+- Kaçış Planları.
+- Özel Tasarım Ürünler.
+- Baskı ve Uygulama Hizmetleri.
+
+Kategoriler yönetim panelinden eklenebilsin, düzenlenebilsin, silinebilsin ve sıralanabilsin.
+
+## Ürün yönetimi
+
+Ürün ekleme, düzenleme ve silme işlemleri olsun.
+
+Ürün alanları:
+
+- Ürün adı.
+- Ürün kodu.
+- SKU.
+- Barkod (isteğe bağlı).
+- Kategori.
+- Alt kategori.
+- Ürün açıklaması.
+- Teknik özellikler.
+- Ürün görselleri.
+- Fiyat.
+- İndirimli fiyat.
+- KDV oranı.
+- Stok miktarı.
+- Stok takibi açık/kapalı.
+- Ölçü.
+- Boyut.
+- Materyal.
+- Ürün seçenekleri.
+- Renk.
+- Ürün varyantları.
+- Üretim veya teslim süresi.
+- SEO başlığı.
+- SEO açıklaması.
+- URL slug.
+- Aktif/pasif.
+- Öne çıkan ürün.
+- Sıralama.
+
+Ürün fiyatları, stokları ve özellikleri yönetim panelinden yönetilebilsin.
+
+---
+
+# 7. ÜYE OLMADAN HIZLI SATIŞ
+
+Müşteri ürün satın almak için zorunlu olarak üyelik oluşturmak zorunda olmasın.
+
+Misafir alışveriş sistemi oluştur.
+
+Misafir sipariş sırasında:
+
+- Ad soyad.
+- Telefon.
+- E-posta.
+- Teslimat adresi.
+- İl.
+- İlçe.
+- Fatura bilgileri (gerektiğinde).
+- Şirket bilgileri (isteğe bağlı).
+- Vergi bilgileri (isteğe bağlı).
+- Sipariş notu.
+
+bilgileri alınabilsin.
+
+Sipariş tamamlandığında:
+
+- Sipariş kodu oluştur.
+- Sipariş bilgilerini SMS ile gönder.
+- Sipariş bilgilerini e-posta ile gönder.
+- Müşteriye sipariş durumunu takip edebileceği bağlantı gönder.
+- Müşteri sipariş kodu ve doğrulayıcı bilgisiyle sipariş durumunu takip edebilsin.
+
+Sipariş takibi için herkese açık, tahmin edilebilir sipariş ID'leri kullanma. Güvenli takip kodu veya doğrulama mekanizması oluştur.
+
+Sipariş oluşturma süreci hızlı, mobil uyumlu ve kolay olsun.
+
+---
+
+# 8. ÜYELİK SİSTEMİ
+
+Üyelik zorunlu olmayacak ancak isteyen müşteriler üye olabilecek.
+
+Müşteri üyeliği:
+
+- Kayıt.
+- Giriş.
+- Şifre sıfırlama.
+- Telefon.
+- E-posta.
+- Ad soyad.
+- Firma bilgileri.
+- Adres defteri.
+- Sipariş geçmişi.
+- Sipariş detayları.
+- Sipariş takibi.
+- Tekrar sipariş.
+- Fatura bilgileri.
+- Hesap bilgilerini düzenleme.
+- Şifre değiştirme.
+
+Üye müşteriler siparişlerini hesaplarından takip edebilsin.
+
+Misafir siparişleri daha sonra hesap oluşturulduğunda, güvenli doğrulama ile ilgili müşterinin hesabına bağlanabilecek şekilde tasarlanabilir.
+
+---
+
+# 9. ÖDEME SİSTEMLERİ
+
+Ödeme seçenekleri:
+
+- Banka havalesi/EFT.
+- Kredi kartı.
+- Yönetim panelinden tanımlanabilecek alternatif ödeme yöntemleri.
+
+## Havale/EFT
+
+Havale/EFT ödeme yöntemi:
+
+- Banka adı.
+- Hesap sahibi.
+- IBAN.
+- Açıklama.
+- Ödeme talimatları.
+
+Yönetim panelinden düzenlenebilsin.
+
+Havale ile sipariş verildiğinde sipariş ödeme bekliyor durumunda oluşturulsun.
+
+Yönetici ödeme geldiğini onaylayabilsin.
+
+## Kredi kartı
+
+Türkiye'de kullanılabilen ödeme sistemlerine uygun bir entegrasyon altyapısı oluştur.
+
+İlk aşamada araştırılabilecek sağlayıcılar:
+
+- iyzico.
+- PayTR.
+- Param.
+- Bankaların sanal POS sistemleri.
+
+Bu sağlayıcıların güncel API ve entegrasyon koşulları doğrulanmadan ücretsiz veya koşulsuz olduklarını varsayma.
+
+Ücretli veya başvuru gerektiren sistemleri ücretsizmiş gibi tanımlama.
+
+Yönetim panelinde:
+
+- Ödeme sağlayıcısı.
+- API anahtarları.
+- Secret key.
+- Merchant bilgileri.
+- Test modu.
+- Canlı mod.
+- Aktif/pasif.
+- Callback/Webhook adresleri.
+- Ödeme açıklamaları.
+
+gibi bilgiler güvenli şekilde yönetilebilsin.
+
+Ödeme sistemlerini modüler tasarla.
+
+API anahtarları ve şifreler açık şekilde müşterilere veya frontend'e gönderilmesin.
+
+Kredi kartı bilgilerinin doğrudan veritabanına kaydedilmesini kesinlikle yapma.
+
+Ödeme entegrasyonunun gerçek çalışabilmesi için sağlayıcı hesabı, API bilgileri ve gerekli onaylar gerektiğini dikkate al.
+
+---
+
+# 10. SMS VE E-POSTA SİSTEMİ
+
+Sipariş bilgileri, sipariş durum değişiklikleri, ödeme bildirimleri ve yönetici bildirimleri SMS ve e-posta üzerinden gönderilebilsin.
+
+## SMS
+
+SMS gönderim altyapısı modüler olsun.
+
+Türkiye'deki SMS servis sağlayıcıları için API entegrasyon altyapısı oluştur.
+
+Örnek sağlayıcılar:
+
+- Netgsm.
+- İleti Merkezi.
+- Verimor.
+- Türkiye'de API sunan diğer uygun sağlayıcılar.
+
+Ücretsiz veya ücretsiz deneme/API erişimi sunan gateway seçenekleri varsa araştırılabilir. Ancak ücretsiz kullanım garanti değilse bunu açıkça belirt.
+
+SMS gateway ayarları yönetim panelinden yapılandırılabilsin:
+
+- API adresi.
+- Kullanıcı adı.
+- Şifre.
+- API token.
+- Gönderici adı.
+- Parametreler.
+- Test SMS gönderimi.
+- Aktif/pasif.
+- SMS şablonları.
+- SMS gönderim logları.
+- Hata kayıtları.
+
+SMS sağlayıcılarını tek bir sağlayıcıya bağımlı kalmadan modüler şekilde tasarla.
+
+## E-posta
+
+SMTP sistemi oluştur.
+
+SMTP ayarları yönetim panelinden yapılandırılabilsin:
+
+- SMTP sunucu.
+- Port.
+- Kullanıcı adı.
+- Şifre.
+- TLS/SSL.
+- Gönderen adı.
+- Gönderen e-posta.
+- Test e-postası gönderimi.
+
+Sipariş, ödeme, teslimat, üyelik ve iş bildirimleri için e-posta şablonları oluştur.
+
+E-posta şablonları yönetim panelinden düzenlenebilsin.
+
+---
+
+# 11. KARGO VE TESLİMAT
+
+Kargo seçenekleri yönetim panelinden yönetilebilsin.
+
+Kargo sistemi modüler olsun.
+
+Örnek:
+
+- Manuel kargo.
+- Kargo firması.
+- Kargo takip numarası.
+- Kargo takip bağlantısı.
+- Kargo ücretleri.
+- Ücretsiz kargo sınırı.
+- Sabit kargo.
+- Sipariş bazlı kargo.
+- Kargo durumları.
+
+Türkiye'deki kargo firmaları için API entegrasyonuna uygun altyapı oluştur.
+
+Kargo firması API'si olmadan gerçek entegrasyon varmış gibi gösterme.
+
+İlk aşamada manuel kargo yönetimi tam çalışsın.
+
+Yönetici:
+
+- Kargo firması seçebilsin.
+- Kargo takip numarası ekleyebilsin.
+- Kargo takip URL'si oluşturabilsin.
+- Siparişi kargoya verildi olarak işaretleyebilsin.
+- Müşteriye SMS/e-posta gönderebilsin.
+
+Müşteri sipariş koduyla kargo takip durumuna ulaşabilsin.
+
+---
+
+# 12. İŞ TAKİP VE HİZMET YÖNETİMİ
+
+Bu sistem sadece ürün satış sistemi değildir.
+
+Firma aynı zamanda özel tasarım, baskı, uygulama, kaçış planı, iş güvenliği dokümanı ve danışmanlık hizmetleri sunmaktadır.
+
+Bu nedenle yönetim panelinde ayrı bir İşler/Hizmetler modülü oluştur.
+
+Yönetici yeni iş kaydı oluşturabilsin.
+
+## İş kaydı
+
+- İş numarası.
+- Müşteri.
+- Firma.
+- İş tanımı.
+- İş kategorisi.
+- İşin oluşturulma tarihi.
+- Planlanan teslim tarihi.
+- İş durumu.
+- İş açıklaması.
+- İş notları.
+- İşe ait ürünler.
+- İşe ait hizmetler.
+- İşe ait giderler.
+- İş bedeli.
+- Tahsil edilen tutar.
+- Kalan bakiye.
+- İş dosyaları.
+- Tasarım dosyaları.
+- Baskı dosyaları.
+- Fotoğraflar.
+- İş teslim bilgileri.
+- İş tamamlanma tarihi.
+
+## İş durumları
+
+- Yeni İş.
+- Teklif Hazırlanıyor.
+- Teklif Verildi.
+- Onay Bekliyor.
+- Onaylandı.
+- Tasarım Aşamasında.
+- Baskı Aşamasında.
+- Uygulama Aşamasında.
+- Beklemede.
+- Tamamlandı.
+- Teslim Edildi.
+- İptal.
+
+İş durumları yönetilebilir olsun.
+
+İşler müşterilerle ilişkilendirilsin.
+
+Bir müşteri için birden fazla iş kaydı oluşturulabilsin.
+
+Bir iş kaydına ürün, hizmet, gider, tahsilat, borç ve ödeme hareketleri bağlanabilsin.
+
+---
+
+# 13. MÜŞTERİ YÖNETİMİ
+
+Yönetim panelinde müşteri yönetimi oluştur.
+
+Müşteriler:
+
+- Bireysel.
+- Kurumsal.
+
+olarak ayrılabilsin.
+
+Müşteri alanları:
+
+- Müşteri kodu.
+- Ad soyad.
+- Firma adı.
+- Telefon.
+- E-posta.
+- Adres.
+- İl.
+- İlçe.
+- Vergi dairesi.
+- Vergi numarası.
+- T.C. kimlik numarası (gerektiğinde ve uygun güvenlik önlemleriyle).
+- Müşteri notları.
+- Müşteri türü.
+- Aktif/pasif.
+- Kayıt tarihi.
+
+Müşteri detay ekranında:
+
+- Siparişler.
+- İşler.
+- Satışlar.
+- Tahsilatlar.
+- Borçlar.
+- Alacaklar.
+- Bakiye.
+- Ödemeler.
+- İletişim geçmişi.
+- Notlar.
+
+görülebilsin.
+
+Müşteriye doğrudan satış kaydı oluşturulabilsin.
+
+Müşteriye iş kaydı oluşturulabilsin.
+
+Müşteri bakiyesi ve geçmiş hareketleri görülebilsin.
+
+---
+
+# 14. SATIŞ VE ÖN MUHASEBE SİSTEMİ
+
+Yönetim panelinde temel bir satış ve ön muhasebe sistemi oluştur.
+
+Bu sistem işletmenin ürün satışlarını, hizmet satışlarını, işlerini, borçlarını, tahsilatlarını, giderlerini ve bakiyelerini takip edebilmelidir.
+
+## Satış
+
+- Ürün satışı.
+- Hizmet satışı.
+- İş bazlı satış.
+- Manuel satış kaydı.
+- Müşteriye satış.
+- Misafir satış.
+- Satış tarihi.
+- Satış numarası.
+- Satış kalemleri.
+- Miktar.
+- Birim fiyat.
+- KDV.
+- İndirim.
+- Toplam.
+- Ödenen.
+- Kalan.
+- Ödeme yöntemi.
+- Satış açıklaması.
+
+## Tahsilat
+
+- Nakit.
+- Havale/EFT.
+- Kredi kartı.
+- Diğer.
+
+Tahsilat kaydı oluşturulabilsin.
+
+Tahsilat müşteriye ve satışa bağlanabilsin.
+
+Tahsilat geçmişi görülebilsin.
+
+## Borç ve alacak
+
+Müşteri bazında:
+
+- Toplam satış.
+- Toplam tahsilat.
+- Toplam borç.
+- Kalan bakiye.
+- Ödeme geçmişi.
+
+görülebilsin.
+
+## Giderler
+
+Gider kayıtları:
+
+- Gider adı.
+- Gider kategorisi.
+- Tarih.
+- Tutar.
+- KDV.
+- Ödeme yöntemi.
+- Açıklama.
+- Belge/fotoğraf.
+- İlgili iş.
+- İlgili müşteri (isteğe bağlı).
+
+## Kasa ve banka
+
+Temel kasa/banka hareketleri oluştur.
+
+- Nakit kasa.
+- Banka hesapları.
+- Tahsilat.
+- Ödeme.
+- Gider.
+- Kasa transferi.
+- Banka transferi.
+- Bakiye takibi.
+
+## Raporlar
+
+- Günlük satış.
+- Haftalık satış.
+- Aylık satış.
+- Yıllık satış.
+- Ürün bazlı satış.
+- Hizmet bazlı satış.
+- Müşteri bazlı satış.
+- Tahsilat raporu.
+- Borç raporu.
+- Alacak raporu.
+- Gider raporu.
+- Kâr-zarar özeti (kullanılan veriler ve hesap yöntemi açıkça belirtilerek).
+- Kasa raporu.
+- Banka raporu.
+- İş bazlı maliyet ve satış raporu.
+
+Ön muhasebe sisteminde her hareketin kayıt izi bulunmalı.
+
+Bir tahsilat veya satış silindiğinde ilgili bakiye hesapları bozulmamalı.
+
+Muhasebe hareketleri birbirinden bağımsız ve yanlışlıkla silinmeye karşı korumalı olmalı. Gerekli durumlarda iptal/ters kayıt yaklaşımı kullanılmalı.
+
+Bu sistem resmi muhasebe yazılımı veya e-fatura sistemi olduğunu iddia etmesin. Temel işletme yönetimi ve ön muhasebe amacı taşısın.
+
+---
+
+# 15. YÖNETİM PANELİ
+
+Güvenli bir yönetim paneli oluştur.
+
+Panel ayrı bir yönetici giriş ekranına sahip olsun.
+
+Yönetim panelinde dashboard:
+
+- Toplam satış.
+- Bugünkü satış.
+- Aylık satış.
+- Bekleyen siparişler.
+- Ödeme bekleyen siparişler.
+- Kargoya verilecek siparişler.
+- Tamamlanan siparişler.
+- Aktif müşteriler.
+- Yeni müşteriler.
+- Bekleyen işler.
+- Devam eden işler.
+- Tamamlanan işler.
+- Tahsilatlar.
+- Toplam alacak.
+- Giderler.
+- Kasa bakiyesi.
+- Stok durumu.
+
+görüntülenebilsin.
+
+## Yönetim menüleri
+
+- Dashboard.
+- Siparişler.
+- Ürünler.
+- Kategoriler.
+- Stok.
+- Müşteriler.
+- İş Takip.
+- Teklifler.
+- Satışlar.
+- Ön Muhasebe.
+- Tahsilatlar.
+- Borçlar/Alacaklar.
+- Giderler.
+- Kasa.
+- Bankalar.
+- Raporlar.
+- Kargo Yönetimi.
+- SMS Yönetimi.
+- E-posta Yönetimi.
+- Ödeme Sistemleri.
+- Sayfa Yönetimi.
+- Menü Yönetimi.
+- Blog/İçerik.
+- Mevzuat İçerikleri.
+- SEO.
+- Logo ve Site Ayarları.
+- Kullanıcı Yönetimi.
+- Sistem Ayarları.
+- Veritabanı Yedekleme.
+- Veritabanı İçe Aktarma.
+- Veritabanı Dışa Aktarma.
+
+Menü yapısı modüler olsun.
+
+---
+
+# 16. LOGO VE SİTE AYARLARI
+
+Yönetim panelinden:
+
+- Logo yükleme.
+- Favicon.
+- Site adı.
+- Site açıklaması.
+- Telefon.
+- E-posta.
+- Adres.
+- WhatsApp numarası.
+- Sosyal medya hesapları.
+- Footer bilgileri.
+- Google Maps bağlantısı.
+- SEO ayarları.
+- Site açılış mesajı.
+- İletişim bilgileri.
+
+yönetilebilsin.
+
+Yüklenen logo uygun boyutlarda site header, footer ve yönetim panelinde kullanılabilsin.
+
+Logo yükleme sistemi güvenli olsun. Dosya türü ve boyutu kontrol edilsin.
+
+---
+
+# 17. TEKLİF SİSTEMİ
+
+İşletmeler veya müşteriler web sitesi üzerinden teklif talep edebilsin.
+
+Teklif talep formu:
+
+- Ad soyad.
+- Firma adı.
+- Telefon.
+- E-posta.
+- Talep edilen hizmet.
+- Ürün.
+- Açıklama.
+- Dosya yükleme.
+- İletişim tercihleri.
+
+Yönetim panelinde teklifler listelensin.
+
+Teklif:
+
+- Yeni.
+- İnceleniyor.
+- Teklif Hazırlanıyor.
+- Müşteriye Gönderildi.
+- Onaylandı.
+- Reddedildi.
+- İşe Dönüştürüldü.
+
+durumlarını alabilsin.
+
+Teklif, iş kaydına veya satış kaydına dönüştürülebilsin.
+
+---
+
+# 18. VERİTABANI YEDEKLEME VE GERİ YÜKLEME
+
+Yönetim panelinde veritabanı dışa aktarma ve içe aktarma modülü oluştur.
+
+## Dışa aktarma
+
+- MySQL veritabanı yedeği.
+- Tüm tablolar.
+- İlişkili veriler.
+- Sistem ayarları.
+- Gerekli yapılandırma verileri.
+
+İndirilebilir SQL yedeği oluştur.
+
+## İçe aktarma
+
+SQL yedeği yüklenerek geri yüklenebilsin.
+
+İçe aktarma işlemi:
+
+- Güvenli olsun.
+- Yetki kontrolü gerektirsin.
+- Dosya türü kontrolü yapsın.
+- Dosya boyutu kontrolü yapsın.
+- Tehlikeli dosyaları kabul etmesin.
+- İşlem öncesi uyarı versin.
+- Mümkünse mevcut veritabanının yedeğini alarak geri dönüş imkânı sunsun.
+
+Veritabanı import/export işlemlerinde paylaşımlı hosting limitlerini dikkate al.
+
+---
+
+# 19. INSTALL.PHP KURULUM SİSTEMİ
+
+Proje ilk kurulumda `install.php` üzerinden kurulum sihirbazı sunabilsin.
+
+Kurulum adımları:
+
+1. PHP sürümü ve gerekli PHP eklentileri kontrolü.
+2. Dosya ve klasör yazma izinleri kontrolü.
+3. MySQL bağlantı bilgileri.
+4. Veritabanı adı.
+5. Veritabanı kullanıcı adı.
+6. Veritabanı şifresi.
+7. Veritabanı host.
+8. Site adı.
+9. Site adresi.
+10. Yönetici ad soyad.
+11. Yönetici kullanıcı adı.
+12. Yönetici e-posta.
+13. Yönetici şifre.
+14. Veritabanı tablolarının oluşturulması.
+15. Başlangıç sistem ayarlarının oluşturulması.
+16. Kurulum tamamlandı ekranı.
+
+Kurulum sonunda:
+
+- config dosyası oluşturulsun.
+- Veritabanı tabloları kurulsun.
+- İlk yönetici hesabı oluşturulsun.
+- Kurulum tamamlandı mesajı verilsin.
+- Kurulum dosyasının tekrar çalıştırılması güvenli şekilde engellensin veya kurulum kilidi oluşturulsun.
+
+Kurulum sihirbazı güvenli olsun.
+
+---
+
+# 20. SEO VE GOOGLE UYUMLULUĞU
+
+SEO sistemi oluştur.
+
+- SEO title.
+- SEO description.
+- URL slug.
+- Canonical URL.
+- Open Graph.
+- Sitemap.xml.
+- Robots.txt.
+- Schema.org.
+- Product schema.
+- Organization schema.
+- Breadcrumb schema.
+- Local business schema (uygun bilgilerle).
+- Blog schema (uygunsa).
+
+Google arama sonuçlarına uygun yapı oluştur.
+
+İş güvenliği, iş güvenliği levhaları, acil durum planları, kaçış planları, iş güvenliği formları, Adıyaman ve ilgili hizmet alanları için SEO uyumlu sayfalar oluştur.
+
+SEO için yapay, tekrarlayan ve anlamsız içerikler üretme.
+
+---
+
+# 21. GÜVENLİK
+
+Aşağıdaki güvenlik önlemlerini uygula:
+
+- PDO.
+- Prepared statements.
+- CSRF koruması.
+- XSS koruması.
+- Session güvenliği.
+- Güvenli parola hashleme.
+- Login rate limiting.
+- Yönetim paneli erişim kontrolü.
+- Rol ve yetki kontrolü.
+- Dosya yükleme kontrolü.
+- SQL import güvenliği.
+- API anahtarı güvenliği.
+- SMTP ve SMS şifrelerinin güvenliği.
+- Ödeme bilgisi güvenliği.
+- Sipariş takip kodlarının tahmin edilememesi.
+- Log sistemi.
+- Kritik işlemlerin kayıt altına alınması.
+- Admin işlemlerinde doğrulama.
+- Gerekli durumlarda iki aşamalı veya doğrulamalı erişim altyapısına uygun yapı.
+
+KVKK kapsamında gerekli bilgilendirme ve veri yönetimi alanları oluştur.
+
+Gizlilik politikası, KVKK aydınlatma metni, çerez bilgilendirmesi, satış koşulları ve mesafeli satış ile ilgili gerekli sayfalar için yönetilebilir içerik yapısı oluştur.
+
+Bu metinleri hukuki onay alınmış metinler gibi sunma. İşletmenin gerçek bilgilerine göre düzenlenmeleri gerektiğini belirt.
+
+---
+
+# 22. TASARIM VE KULLANICI DENEYİMİ
+
+Tasarım:
+
+- Modern.
+- Profesyonel.
+- Kurumsal.
+- İş güvenliği sektörüne uygun.
+- Responsive.
+- Mobil öncelikli.
+- Hızlı.
+- Kullanıcı dostu.
+- SEO uyumlu.
+
+ULCStore ürün sayfaları kolay kullanılabilsin.
+
+Ürün görselleri, fiyatlar, açıklamalar, stok bilgileri ve satın alma alanı düzenli olsun.
+
+Sepet ve ödeme işlemleri mobil cihazlarda kolay kullanılabilsin.
+
+Yönetim paneli masaüstünde verimli kullanılacak, mobilde de temel işlemler yapılabilecek şekilde tasarlansın.
+
+Gereksiz karmaşık arayüzlerden kaçın.
+
+---
+
+# 23. TEST VE HATA KONTROLÜ
+
+Projeyi tamamladığını söylemeden önce kapsamlı test yap.
+
+Test edilmesi gerekenler:
+
+- Kurulum sihirbazı.
+- MySQL bağlantısı.
+- Veritabanı kurulumu.
+- Admin giriş.
+- Admin çıkış.
+- Parola değiştirme.
+- Ürün oluşturma.
+- Ürün düzenleme.
+- Ürün silme.
+- Kategori oluşturma.
+- Stok yönetimi.
+- Müşteri oluşturma.
+- Misafir sipariş.
+- Üyelik.
+- Üye sipariş.
+- Sepet.
+- Sipariş oluşturma.
+- Havale siparişi.
+- Kredi kartı entegrasyon test modu.
+- SMS test.
+- SMTP test.
+- Kargo yönetimi.
+- Sipariş takip.
+- İş kaydı.
+- İş durum değiştirme.
+- Teklif.
+- Satış kaydı.
+- Tahsilat.
+- Gider.
+- Kasa.
+- Bakiye.
+- Raporlar.
+- Logo yükleme.
+- Sayfa yönetimi.
+- SEO.
+- SQL export.
+- SQL import.
+- Mobil görünüm.
+- Tablet görünüm.
+- Masaüstü görünüm.
+- PHP hataları.
+- JavaScript hataları.
+- SQL hataları.
+- Yetki kontrolleri.
+- Güvenlik kontrolleri.
+
+Test edilemeyen API'ler, ödeme sistemleri, SMS sağlayıcıları veya kargo API'leri varsa bunları gerçek çalışıyormuş gibi gösterme.
+
+Test edilmemiş entegrasyonları açıkça belirt.
+
+---
+
+# 24. NPM BUILD VE RELEASE ÇIKTISI
+
+Geliştirme işlemleri tamamlandıktan sonra:
+
+1. npm bağımlılıklarını kontrol et.
+2. npm build çalıştır.
+3. Build hatalarını düzelt.
+4. JavaScript hatalarını kontrol et.
+5. CSS hatalarını kontrol et.
+6. PHP dosyalarını kontrol et.
+7. Veritabanı şemasını kontrol et.
+8. Gerekli dosyaları test et.
+9. Release paketini oluştur.
+10. Release klasörüne yalnızca sunucuda çalışması gereken dosyaları aktar.
+
+Sunucuya Node.js, npm veya Composer kurmak zorunda kalınmasın.
+
+## Release klasörü
+
+Çalışır PHP dosyaları, gerekli frontend build dosyaları, PHP modülleri, kurulum dosyası, veritabanı kurulum dosyaları, gerekli assetler ve sistem için gerekli diğer dosyalar `release` klasöründe bulunsun.
+
+Release klasörünün içerisinde geliştiriciye ait gereksiz dosyalar bulunmasın:
+
+- node_modules.
+- Geliştirme kaynak dosyaları (sunucuda gerekmiyorsa).
+- Test dosyaları.
+- Git dosyaları.
+- Gereksiz loglar.
+- Geçici dosyalar.
+- Geliştirme ortamı yapılandırmaları.
+- Gereksiz dokümanlar.
+
+Ancak uygulamanın çalışması için gerekli PHP, JS, CSS, görsel, font, modül, kütüphane ve yapılandırma dosyaları eksiksiz olsun.
+
+Release klasörü FTP üzerinden hosting hesabına aktarılabilecek şekilde hazır olsun.
+
+---
+
+# 25. GELİŞTİRME YAKLAŞIMI
+
+Projeyi bir defada kontrolsüz biçimde üretme.
+
+Önce mevcut proje dosyalarını ve sohbet geçmişini incele.
+
+Ardından:
+
+1. Proje mimarisini belirle.
+2. Veritabanı tasarımını oluştur.
+3. CORE sistemini oluştur.
+4. Kurulum sistemini oluştur.
+5. Kurumsal web sitesini oluştur.
+6. CMS ve içerik yönetimini oluştur.
+7. ULCStore sistemini oluştur.
+8. Üyelik ve misafir siparişini oluştur.
+9. Ödeme altyapısını oluştur.
+10. SMS ve e-posta altyapısını oluştur.
+11. Kargo altyapısını oluştur.
+12. Müşteri sistemini oluştur.
+13. İş takip sistemini oluştur.
+14. Satış ve ön muhasebe sistemini oluştur.
+15. Yönetim panelini oluştur.
+16. Yedekleme ve geri yükleme sistemini oluştur.
+17. Güvenlik kontrollerini yap.
+18. Testleri yap.
+19. npm build işlemini tamamla.
+20. Release klasörünü oluştur.
+
+Her modülün birbiriyle uyumlu çalışmasını sağla.
+
+Bir modül tamamlanmadan diğer modüle geçildiğinde mevcut çalışan modülleri bozma.
+
+Mevcut kodları incelemeden rastgele dosyaları silme veya yeniden yazma.
+
+Veritabanında mevcut verileri gereksiz yere silme.
+
+Bir hata düzeltirken başka modüllerde çalışan özellikleri bozma.
+
+Eksik veya test edilmemiş işlevleri tamamlanmış gibi gösterme.
+
+**Nihai hedef:** ULC İŞ GÜVENLİĞİ için FTP ile paylaşımlı hostinge yüklenerek `install.php` üzerinden kurulabilen, kurumsal tanıtım sitesi, ULCStore e-ticaret, müşteri yönetimi, iş takip, satış, tahsilat, borç/alacak ve temel ön muhasebe işlevlerini bir arada sunan, güvenli, modüler ve sürdürülebilir bir PHP/MySQL sistemi oluşturmaktır.
